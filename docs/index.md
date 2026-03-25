@@ -12,7 +12,7 @@ hero:
 
 <div class="stats-container">
   <div class="stat-item">
-    <span class="stat-number">128</span>
+    <span class="stat-number" id="user-count">105</span>
     <span class="stat-label">已学习用户</span>
   </div>
   <div class="stat-item">
@@ -30,17 +30,17 @@ hero:
 ## 核心章节
 
 <div class="chapter-grid">
-  <a href="/chapter1" class="chapter-card">
+  <a href="/chapter1" class="chapter-card" onclick="incrementCounter()">
     <span class="chapter-num">01</span>
     <span class="chapter-title">认识 OpenClaw</span>
     <span class="chapter-desc">理解什么是 OpenClaw，它对你有什么用</span>
   </a>
-  <a href="/chapter2" class="chapter-card">
+  <a href="/chapter2" class="chapter-card" onclick="incrementCounter()">
     <span class="chapter-num">02</span>
     <span class="chapter-title">安装 OpenClaw</span>
     <span class="chapter-desc">手把手教你安装配置，win/Mac 都有</span>
   </a>
-  <a href="/chapter3" class="chapter-card">
+  <a href="/chapter3" class="chapter-card" onclick="incrementCounter()">
     <span class="chapter-num">03</span>
     <span class="chapter-title">常见问题</span>
     <span class="chapter-desc">覆盖安装中的坑，一站式解决</span>
@@ -56,12 +56,10 @@ hero:
 > - 章节末尾有常见问题解答，帮助巩固所学
 > - "磨刀不误砍柴工，先看导览再学习，效率翻倍哦。"
 
----
-
-## 已学习用户评价
-
-> "跟着教程一步步来，5 分钟就装好了，省了 500 块！" — 小明同学
-
-> "步骤很详细，小白也能看懂，强烈推荐！" — 李四
-
-<div class="rating">⭐⭐⭐⭐⭐ 4.9 分评价</div>
+<script>
+let userCount = 105;
+function incrementCounter() {
+  userCount++;
+  document.getElementById('user-count').textContent = userCount;
+}
+</script>

@@ -23,7 +23,7 @@ export default {
     },
 
     footer: {
-      message: '由 OpenClaw AI 助手生成',
+      message: '开发者：Na He | 小红书：七九六十三',
       copyright: '© 2026 OpenClaw Tutorial'
     },
 
