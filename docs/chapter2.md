@@ -2,17 +2,16 @@
 title: 第二章：安装 OpenClaw
 ---
 
-# 第二章：选择你的操作系统
+# 第二章：安装 OpenClaw
 
-请选择你的电脑系统：
+## 本章内容
 
-| Windows | Mac |
-|:---:|:---:|
-| 🖥️ Windows 用户请点击 → | 🍎 Mac 用户请点击 → |
-| [Windows 安装指南](./chapter2-windows) | [Mac 安装指南](./chapter2-mac) |
+- [2.1 选择你的操作系统](/chapter2-1)
+- [2.2 Windows 安装指南](/chapter2-2)
+- [2.3 申请 MiniMax API Key](/chapter2-3)
 
-> [!tip]
-> 安装后需要配置模型才能正常使用，别忘了完成配置步骤！
+---
 
-> [!note]
-> 如果不确定自己是什么系统，点击屏幕左下角 Windows 图标或左上角苹果图标查看
+<div class="chapter-nav">
+  <a href="/chapter2-1" class="nav-button">→ 开始学习</a>
+</div>

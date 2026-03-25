@@ -57,9 +57,16 @@ hero:
 > - "磨刀不误砍柴工，先看导览再学习，效率翻倍哦。"
 
 <script>
-let userCount = 105;
-function incrementCounter() {
-  userCount++;
-  document.getElementById('user-count').textContent = userCount;
-}
+document.addEventListener('DOMContentLoaded', function() {
+  var countEl = document.getElementById('user-count');
+  if (countEl) {
+    var userCount = parseInt(countEl.textContent) || 105;
+    document.querySelectorAll('.chapter-card, .action-button').forEach(function(el) {
+      el.addEventListener('click', function() {
+        userCount++;
+        countEl.textContent = userCount;
+      });
+    });
+  }
+});
 </script>

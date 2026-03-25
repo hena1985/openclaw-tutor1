@@ -12,11 +12,24 @@ export default {
     sidebar: {
       '/': [
         {
-          text: '目录',
+          text: '第一章：认识 OpenClaw',
           items: [
-            { text: '第一章：认识 OpenClaw', link: '/chapter1' },
-            { text: '第二章：安装 OpenClaw', link: '/chapter2' },
-            { text: '第三章：常见问题', link: '/chapter3' },
+            { text: '1.1 什么是 OpenClaw？', link: '/chapter1-1' },
+            { text: '1.2 对你有什么用？', link: '/chapter1-2' },
+          ]
+        },
+        {
+          text: '第二章：安装 OpenClaw',
+          items: [
+            { text: '2.1 选择操作系统', link: '/chapter2-1' },
+            { text: '2.2 Windows 安装', link: '/chapter2-2' },
+            { text: '2.3 申请 API Key', link: '/chapter2-3' },
+          ]
+        },
+        {
+          text: '第三章：常见问题',
+          items: [
+            { text: '常见问题解答', link: '/chapter3' },
           ]
         }
       ]
